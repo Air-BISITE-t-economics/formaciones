@@ -327,7 +327,7 @@ Con esta configuración, OpenClaw llama a `http://n8n:5678/webhook/...` sin sali
 
 ### Lo que no hay que hacer
 
-No darle al agente acceso completo a la API de n8n. Parece cómodo porque así podría crear y gestionar workflows de forma autónoma, pero elimina todas las ventajas de aislamiento. Lo correcto es limitar su acceso a los webhooks de workflows concretos y previamente aprobados.
+No darle al agente acceso completo a la API de n8n. Lo correcto es limitar su acceso a los webhooks de workflows concretos y previamente aprobados.
 
 ---
 
@@ -368,7 +368,7 @@ El inconveniente es que la API key de ClickUp queda en el entorno del agente. Pa
 
 ClickUp también puede avisar al agente cuando algo cambia: una tarea nueva, un cambio de estado, un comentario. Basta con ir a Settings > Integrations > Webhooks en ClickUp y apuntar al endpoint del Gateway de OpenClaw.
 
-Un ejemplo práctico para AirInstitute: cuando una tarea pase a estado "En revisión" en ClickUp, el agente puede notificar automáticamente en el canal de Telegram o Slack del equipo con el nombre de la tarea, quién la creó y un enlace directo.
+Un ejemplo práctico: cuando una tarea pase a estado "En revisión" en ClickUp, el agente puede notificar automáticamente en el canal de Telegram o Slack del equipo con el nombre de la tarea, quién la creó y un enlace directo.
 
 ---
 
@@ -441,5 +441,4 @@ Una vez que las integraciones anteriores funcionan, configurar un heartbeat diar
 
 ---
 
-*Documento interno de AirInstitute. Última revisión: Abril 2026.*  
-*OpenClaw es un proyecto de código abierto independiente, no afiliado a Anthropic.*
+*Documento interno de AirInstitute
